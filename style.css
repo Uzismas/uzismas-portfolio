@@ -285,3 +285,5 @@ a { color: inherit; }
 .proj-one .proj-shot { aspect-ratio: auto; height: 100%; min-height: 320px; border-bottom: 0; border-right: 1px solid var(--rule); }
 .proj-one .proj-body { padding: 2.2rem 2.4rem; justify-content: center; }
 @media (max-width: 960px) { .proj-one .proj { grid-template-columns: 1fr; } .proj-one .proj-shot { min-height: 0; aspect-ratio: 16 / 10; border-right: 0; border-bottom: 1px solid var(--rule); } }
+
+.more-work { margin-top: 4.5rem; font-size: 1.5rem; }
